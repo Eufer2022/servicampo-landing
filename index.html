@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicampo Tandil. Venta de maquinaria agrícola, vial e industrial, repuestos y asesoramiento comercial.">
+    <title>Servicampo Tandil | Maquinaria y Repuestos</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header class="header">
+
+        <a href="#inicio" class="logo">
+            <img src="img/logo.jpg" alt="Logo de Servicampo Tandil" width="180">
+        </a>
+
+        
+<!-- Menú de navegación -->
+<nav class="navbar" aria-label="Navegación principal">
+    <ul class="nav-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#maquinaria">Maquinaria</a></li>
+        <li><a href="#marcas">Marcas</a></li>
+        <li><a href="#repuestos">Repuestos</a></li>
+        <li><a href="#postventa">Postventa</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+</header>
+
+    <!-- Contenido principal -->
+    <main>
+
+
+<!-- Presentación principal -->
+<section id="inicio" class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-subtitle">
+            Agro · Construcción · Industria
+        </span>
+
+        <h1>Maquinaria que impulsa tu crecimiento</h1>
+
+        <p>
+            Encontrá el equipamiento que necesitás para
+            potenciar tu actividad, con asesoramiento
+            comercial y servicio postventa.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#maquinaria" class="btn btn-primary">
+                Ver maquinaria
+            </a>
+
+            <a href="#contacto" class="btn btn-secondary">
+                Contactanos
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Sobre nosotros -->
+<section id="nosotros" class="nosotros">
+
+    <div class="container">
+
+        <span class="section-subtitle">
+            Conocé nuestra empresa
+        </span>
+
+        <h2>Somos Servicampo Tandil</h2>
+
+        <p>
+            Somos una empresa ubicada en Tandil,
+            provincia de Buenos Aires, dedicada a la
+            comercialización de maquinaria agrícola,
+            vial e industrial.
+        </p>
+
+        <p>
+            Trabajamos con marcas como Michigan y Hanomag,
+            ofreciendo soluciones para productores
+            agropecuarios, empresas constructoras,
+            industrias y comercios.
+        </p>
+
+        <div class="beneficios">
+
+            <article class="beneficio">
+                <h3>Maquinaria</h3>
+                <p>
+                    Equipos para diferentes actividades
+                    y necesidades de trabajo.
+                </p>
+            </article>
+
+            <article class="beneficio">
+                <h3>Asesoramiento comercial</h3>
+                <p>
+                    Atención personalizada para ayudarte
+                    a elegir el equipo adecuado.
+                </p>
+            </article>
+
+            <article class="beneficio">
+                <h3>Servicio postventa</h3>
+                <p>
+                    Repuestos, filtros, lubricantes
+                    y acompañamiento después de la compra.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+
+        </section>
+
+<!-- Catálogo de maquinaria -->
+<section id="maquinaria" class="maquinaria">
+
+    <div class="container">
+
+        <span class="section-subtitle">
+            Nuestros productos
+        </span>
+
+        <h2>Encontrá tu próxima máquina</h2>
+
+        <p>
+            Descubrí nuestra línea de maquinaria agrícola,
+            vial e industrial.
+        </p>
+
+        <!-- Buscador y filtros -->
+        <div class="filtros">
+
+            <label for="buscador">Buscar maquinaria</label>
+
+            <input
+                type="search"
+                id="buscador"
+                placeholder="Buscar por modelo..."
+            >
+
+            <label for="filtro-marca">Marca</label>
+
+            <select id="filtro-marca">
+                <option value="todos">Todas las marcas</option>
+                <option value="Michigan">Michigan</option>
+                <option value="Hanomag">Hanomag</option>
+            </select>
+
+            <label for="filtro-categoria">Categoría</label>
+
+            <select id="filtro-categoria">
+                <option value="todos">Todas las categorías</option>
+                <option value="palas">Palas cargadoras</option>
+                <option value="autoelevadores">Autoelevadores</option>
+                <option value="tractores">Tractores</option>
+                <option value="minicargadoras">Minicargadoras</option>
+                <option value="excavadoras">Excavadoras</option>
+                <option value="retroexcavadoras">Retroexcavadoras</option>
+                <option value="motoniveladoras">Motoniveladoras</option>
+                <option value="electricos">Línea eléctrica</option>
+            </select>
+
+        </div>
+
+        <!-- Contenedor dinámico de productos -->
+        <div id="catalogo" class="catalogo">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Nuestras marcas -->
+<section id="marcas" class="marcas">
+
+    <div class="container">
+
+        <span class="section-subtitle">
+            Calidad y confianza
+        </span>
+
+        <h2>Nuestras marcas</h2>
+
+        <p>
+            Trabajamos con marcas que ofrecen soluciones
+            para diferentes sectores productivos.
+        </p>
+
+        <div class="marcas-grid">
+
+            <article class="marca">
+
+                <img
+                    src="img/michigan.png"
+                    alt="Logo de Michigan"
+                    width="200"
+                    loading="lazy"
+                >
+
+                <h3>Michigan</h3>
+
+                <p>
+                    Maquinaria vial e industrial para
+                    diferentes necesidades de trabajo.
+                </p>
+
+            </article>
+
+            <article class="marca">
+
+                <img
+                    src="img/hanomag.png"
+                    alt="Logo de Hanomag"
+                    width="200"
+                    loading="lazy"
+                >
+
+                <h3>Hanomag</h3>
+
+                <p>
+                    Maquinaria agrícola orientada
+                    a las necesidades del productor.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Repuestos y mantenimiento -->
+<section id="repuestos" class="repuestos">
+
+    <div class="container">
+
+        <span class="section-subtitle">
+            Mantené tu equipo en movimiento
+        </span>
+
+        <h2>Repuestos y mantenimiento</h2>
+
+        <p>
+            Encontrá los productos necesarios para
+            el mantenimiento y funcionamiento de
+            tu maquinaria.
+        </p>
+
+        <div class="repuestos-grid">
+
+            <!-- Repuestos -->
+            <article class="repuesto-card">
+
+                <img
+                    src="img/repuestos.jpg"
+                    alt="Repuestos para maquinaria"
+                    loading="lazy"
+                >
+
+                <h3>Repuestos</h3>
+
+                <p>
+                    Componentes para maquinaria
+                    agrícola, vial e industrial.
+                </p>
+
+            </article>
+
+            <!-- Filtros -->
+            <article class="repuesto-card">
+
+                <img
+                    src="img/filtros.jpg"
+                    alt="Filtros para maquinaria"
+                    loading="lazy"
+                >
+
+                <h3>Filtros</h3>
+
+                <p>
+                    Filtros de aire, aceite,
+                    combustible e hidráulicos.
+                </p>
+
+            </article>
+
+            <!-- Lubricantes -->
+            <article class="repuesto-card">
+
+                <img
+                    src="img/lubricantes.jpg"
+                    alt="Aceites y lubricantes"
+                    loading="lazy"
+                >
+
+                <h3>Lubricantes</h3>
+
+                <p>
+                    Aceites de motor, transmisión
+                    y sistemas hidráulicos.
+                </p>
+
+            </article>
+
+        </div>
+
+        <div class="repuestos-consulta">
+
+            <h3>¿Necesitás un repuesto para tu máquina?</h3>
+
+            <p>
+                Consultanos indicando la marca
+                y el modelo de tu equipo.
+            </p>
+
+            <a href="#contacto" class="btn btn-primary">
+                Consultar disponibilidad
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Servicio postventa -->
+<section id="postventa" class="postventa">
+
+    <div class="container">
+
+        <span class="section-subtitle">
+            Te acompañamos después de tu compra
+        </span>
+
+        <h2>Servicio Postventa</h2>
+
+        <p>
+            Nuestro compromiso continúa después
+            de la entrega de tu maquinaria.
+            Te acompañamos para que puedas mantener
+            tu equipo en óptimas condiciones.
+        </p>
+
+        <div class="postventa-grid">
+
+            <div class="postventa-imagen">
+
+                <img
+                    src="img/postventa.jpg"
+                    alt="Mantenimiento de maquinaria"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="postventa-servicios">
+
+                <article class="servicio">
+                    <h3>Asistencia técnica</h3>
+                    <p>
+                        Orientación y asesoramiento ante
+                        consultas sobre tu maquinaria.
+                    </p>
+                </article>
+
+                <article class="servicio">
+                    <h3>Mantenimiento preventivo</h3>
+                    <p>
+                        Asesoramiento para el cuidado
+                        y mantenimiento de tus equipos.
+                    </p>
+                </article>
+
+                <article class="servicio">
+                    <h3>Provisión de repuestos</h3>
+                    <p>
+                        Componentes, filtros y lubricantes
+                        para diferentes modelos de maquinaria.
+                    </p>
+                </article>
+
+                <article class="servicio">
+                    <h3>Atención personalizada</h3>
+                    <p>
+                        Acompañamiento y atención
+                        después de cada operación comercial.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+        <a href="#contacto" class="btn btn-primary">
+            Contactar con postventa
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="contacto">
+
+    <div class="container">
+
+        <span class="section-subtitle">
+            Estamos para asesorarte
+        </span>
+
+        <h2>Contactanos</h2>
+
+        <p>
+            Encontrá la solución que necesitás
+            para tu actividad.
+        </p>
+
+        <div class="contacto-grid">
+
+            <!-- Información de contacto -->
+            <div class="contacto-info">
+
+                <h3>Información de contacto</h3>
+
+                <address>
+
+                    <p>
+                        <strong>Ubicación:</strong>
+                        Tandil, Buenos Aires, Argentina.
+                    </p>
+
+                    <p>
+                        <strong>Teléfono:</strong>
+                        Pendiente de completar.
+                    </p>
+
+                    <p>
+                        <strong>Correo electrónico:</strong>
+                        Pendiente de completar.
+                    </p>
+
+                </address>
+
+                <h3>Horarios de atención</h3>
+
+                <p>Pendiente de completar.</p>
+
+            </div>
+
+            <!-- Formulario de contacto -->
+            <form id="form-contacto" class="form-contacto">
+
+                <h3>Envianos tu consulta</h3>
+
+                <label for="nombre">Nombre y apellido</label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    placeholder="Ingresá tu nombre"
+                    required
+                >
+
+                <label for="telefono">Teléfono</label>
+
+                <input
+                    type="tel"
+                    id="telefono"
+                    name="telefono"
+                    placeholder="Ingresá tu teléfono"
+                    required
+                >
+
+                <label for="email">Correo electrónico</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Ingresá tu email"
+                >
+
+                <label for="motivo">Motivo de consulta</label>
+
+                <select id="motivo" name="motivo" required>
+
+                    <option value="">Seleccionar motivo</option>
+                    <option value="Maquinaria">Maquinaria</option>
+                    <option value="Repuestos">Repuestos</option>
+                    <option value="Filtros y lubricantes">
+                        Filtros y lubricantes
+                    </option>
+                    <option value="Postventa">Postventa</option>
+                    <option value="Otros">Otros</option>
+
+                </select>
+
+                <label for="mensaje">Mensaje</label>
+
+                <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="5"
+                    placeholder="¿En qué podemos ayudarte?"
+                    required
+                ></textarea>
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                    disabled
+                >
+                    Enviar por WhatsApp
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+<!-- Pie de página -->
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-empresa">
+
+                <img
+                    src="img/logo.jpg"
+                    alt="Logo de Servicampo Tandil"
+                    width="180"
+                    loading="lazy"
+                >
+
+                <p>
+                    Maquinaria, repuestos y soluciones
+                    para el agro, la construcción
+                    y la industria.
+                </p>
+
+            </div>
+
+            <div class="footer-enlaces">
+
+                <h3>Enlaces rápidos</h3>
+
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#maquinaria">Maquinaria</a></li>
+                    <li><a href="#marcas">Nuestras marcas</a></li>
+                    <li><a href="#repuestos">Repuestos</a></li>
+                    <li><a href="#postventa">Postventa</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-contacto">
+
+                <h3>Contacto</h3>
+
+                <p>Tandil, Buenos Aires, Argentina.</p>
+
+                <a href="#contacto">
+                    Realizar una consulta
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Servicampo Tandil.
+                Todos los derechos reservados.
+            </p>
+
+            <a href="#inicio">Volver arriba ↑</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
