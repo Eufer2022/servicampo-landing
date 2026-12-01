@@ -1,0 +1,8 @@
+# Archivos temporales de maquinaria
+descarga_maquinaria/
+respaldo_maquinaria/
+maquinaria_fotos.zip
+__pycache__/
+# Scripts auxiliares de descarga
+descargar_maquinaria.py
+descargar_maquinaria_original.py

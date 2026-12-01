@@ -203,14 +203,44 @@
             </select>
 
         </div>
+<div class="catalogo-controles">
 
+    <p id="contador-resultados" aria-live="polite"></p>
+
+    <button
+        type="button"
+        id="limpiar-filtros"
+        class="btn btn-limpiar">
+        Limpiar filtros
+    </button>
+
+</div>
         <!-- Contenedor dinámico de productos -->
         <div id="catalogo" class="catalogo">
 
         </div>
 
     </div>
+<!-- Controles de paginación -->
+<div id="paginacion" class="paginacion">
 
+    <button
+        type="button"
+        id="pagina-anterior"
+        class="btn btn-paginacion">
+        Anterior
+    </button>
+
+    <span id="info-pagina"></span>
+
+    <button
+        type="button"
+        id="pagina-siguiente"
+        class="btn btn-paginacion">
+        Siguiente
+    </button>
+
+</div>
 </section>
 
 <!-- Nuestras marcas -->
@@ -636,6 +666,24 @@
     </div>
 
 </footer>
+
+<!-- ========================================
+     MODAL DE DETALLES DEL PRODUCTO
+======================================== -->
+
+<dialog id="modal-producto" class="modal-producto">
+
+    <button
+        type="button"
+        id="cerrar-modal"
+        class="cerrar-modal"
+        aria-label="Cerrar ventana">
+        &times;
+    </button>
+
+    <div id="modal-contenido"></div>
+
+</dialog>
 
 </body>
 </html>
