@@ -6,35 +6,53 @@
     <meta name="description" content="Servicampo Tandil. Venta de maquinaria agrícola, vial e industrial, repuestos y asesoramiento comercial.">
     <title>Servicampo Tandil | Maquinaria y Repuestos</title>
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/productos.js" defer></script>
     <script src="js/app.js" defer></script>
 </head>
 <body>
 
-    <!-- Encabezado -->
-    <header class="header">
+   
+<!-- Encabezado -->
+<header class="header">
 
-        <a href="#inicio" class="logo">
-            <img src="img/logo.jpg" alt="Logo de Servicampo Tandil" width="180">
-        </a>
+    <a href="#inicio" class="logo">
+        <img src="img/logo.jpg" alt="Logo de Servicampo Tandil" width="180">
+    </a>
 
-        
-<!-- Menú de navegación -->
-<nav class="navbar" aria-label="Navegación principal">
-    <ul class="nav-menu">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#nosotros">Nosotros</a></li>
-        <li><a href="#maquinaria">Maquinaria</a></li>
-        <li><a href="#marcas">Marcas</a></li>
-        <li><a href="#repuestos">Repuestos</a></li>
-        <li><a href="#postventa">Postventa</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-    </ul>
-</nav>
+    <!-- Botón menú hamburguesa -->
+    <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="nav-menu">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- Menú de navegación -->
+    <nav class="navbar" aria-label="Navegación principal">
+
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#maquinaria">Maquinaria</a></li>
+            <li><a href="#marcas">Marcas</a></li>
+            <li><a href="#repuestos">Repuestos</a></li>
+            <li><a href="#postventa">Postventa</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+
+    </nav>
+
 </header>
 
-    <!-- Contenido principal -->
-    <main>
-
+<!-- Contenido principal -->
+<main>
 
 <!-- Presentación principal -->
 <section id="inicio" class="hero">
@@ -171,6 +189,16 @@
                 <option value="excavadoras">Excavadoras</option>
                 <option value="retroexcavadoras">Retroexcavadoras</option>
                 <option value="motoniveladoras">Motoniveladoras</option>
+                <option value="compactadores">Compactadores</option>
+                <option value="topadoras">Topadoras</option>
+                <option value="manipuladores">Manipuladores telescópicos</option>
+                <option value="volquetes">Volquetes</option>
+                <option value="forestal">Línea forestal</option>
+                <option value="apiladores">Apiladores</option>
+                <option value="transpaletas">Transpaletas</option>
+                <option value="mesas-elevadoras">Mesas elevadoras</option>
+                <option value="plataformas">Plataformas de elevación</option>
+                <option value="accesorios">Accesorios</option>
                 <option value="electricos">Línea eléctrica</option>
             </select>
 

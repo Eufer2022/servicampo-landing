@@ -1092,4 +1092,98 @@ button:focus-visible {
     }
 
 }
+/* ========================================
+   MENÚ HAMBURGUESA
+======================================== */
 
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+    width: 45px;
+    height: 45px;
+
+    background-color: transparent;
+    border: 2px solid var(--verde-oscuro);
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 23px;
+    height: 3px;
+
+    background-color: var(--verde-oscuro);
+    border-radius: 2px;
+
+    transition: transform 0.3s ease,
+                opacity 0.3s ease;
+}
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        max-width: calc(100% - 65px);
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .navbar {
+        width: 100%;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .nav-menu li {
+        border-bottom: 1px solid #E0E0E0;
+    }
+
+    .nav-menu a {
+        display: block;
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .nav-menu a:hover {
+        background-color: var(--gris-claro);
+    }
+
+}
+/* Estados del menú hamburguesa */
+
+@media (max-width: 768px) {
+
+    .nav-menu.cerrado {
+        display: none;
+    }
+
+}
+
+.menu-toggle.activo span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle.activo span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.activo span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
