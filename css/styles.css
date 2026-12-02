@@ -1435,3 +1435,172 @@ button:focus-visible {
     font-size: 14px;
     border-bottom: 1px solid #eeeeee;
 }
+/* Boton flotante de WhatsApp */
+
+.whatsapp-flotante {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 999;
+    text-decoration: none;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.whatsapp-flotante:hover {
+    background-color: #128C7E;
+    transform: scale(1.1);
+}
+
+@media (max-width: 480px) {
+    .whatsapp-flotante {
+        width: 52px;
+        height: 52px;
+        bottom: 15px;
+        right: 15px;
+    }
+}
+/* Boton de consulta por WhatsApp */
+
+.btn-whatsapp {
+    background-color: #128C7E;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #075E54;
+    color: #ffffff;
+}
+
+.modal-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+/* Formulario de contacto */
+
+#form-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+#form-contacto label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: #202520;
+}
+
+#form-contacto input,
+#form-contacto select,
+#form-contacto textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d5dcd5;
+    border-radius: 6px;
+    background-color: #f5f7f5;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    transition: border-color 0.3s;
+}
+
+#form-contacto input:focus,
+#form-contacto select:focus,
+#form-contacto textarea:focus {
+    outline: none;
+    border-color: #259B38;
+    box-shadow: 0 0 0 3px rgba(37, 155, 56, 0.12);
+}
+
+#form-contacto textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#form-contacto button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: #174D2B;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#form-contacto button[type="submit"]:hover {
+    background-color: #259B38;
+}
+
+@media (max-width: 768px) {
+    #form-contacto {
+        padding: 20px;
+    }
+}
+/* Enlaces de contacto */
+
+#contacto p a {
+    color: inherit;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.3s;
+}
+
+#contacto p a:hover {
+    color: #DDB82E;
+    text-decoration: underline;
+}
+/* Ajustes para celulares pequeños */
+
+@media (max-width: 480px) {
+
+    .header {
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    .header img {
+        max-width: 190px;
+        height: auto;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .hero {
+        padding-top: 40px;
+        padding-bottom: 70px;
+    }
+
+    .whatsapp-flotante {
+        width: 46px;
+        height: 46px;
+        right: 12px;
+        bottom: 12px;
+    }
+}

@@ -13,7 +13,7 @@ const productos = [
             "aireAcondicionado": false
         },
         "imagen": "img/maquinaria/michigan/r40-cii-1.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/622_618CargadorasR40CIIMichgian.pdf"
     },
     {
         "id": 2,
@@ -30,7 +30,7 @@ const productos = [
             "aireAcondicionado": false
         },
         "imagen": "img/maquinaria/michigan/r45-iv-2.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/651_638632BASEMichiganMiniCargadoraR45IV.pdf"
     },
     {
         "id": 3,
@@ -82,7 +82,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/fp55-iv-5.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/669_CargadorasFP55IVARTMichigan.pdf"
     },
     {
         "id": 6,
@@ -98,7 +98,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/fp75-iv-6.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/670_CargadorasFP75IVARTMichigan.pdf"
     },
     {
         "id": 7,
@@ -315,7 +315,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/m160hd-19.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/610_568BASEMichiganMiniCargadoraM160HD.pdf"
     },
     {
         "id": 20,
@@ -477,7 +477,7 @@ const productos = [
             "desplazador": true
         },
         "imagen": "img/maquinaria/michigan/me30-45t-29.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/534_BASEMichiganExcavadoraME3045.pdf"
     },
     {
         "id": 30,
@@ -575,7 +575,7 @@ const productos = [
             "desplazador": true
         },
         "imagen": "img/maquinaria/michigan/me70-30d-35.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/537_BASEMichiganExcavadoraME7030D.pdf"
     },
     {
         "id": 36,
@@ -590,7 +590,7 @@ const productos = [
             "desplazador": true
         },
         "imagen": "img/maquinaria/michigan/me70-45-36.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/606_537BASEMichiganExcavadoraME7045T.pdf"
     },
     {
         "id": 37,
@@ -605,7 +605,7 @@ const productos = [
             "desplazador": true
         },
         "imagen": "img/maquinaria/michigan/me100-30d-37.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/538_BASEMichiganExcavadoraME10030D.pdf"
     },
     {
         "id": 38,
@@ -620,7 +620,7 @@ const productos = [
             "desplazador": "Individual y paralelo"
         },
         "imagen": "img/maquinaria/michigan/me160-30d-38.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/539_BASEMichiganExcavadoraME16030D.pdf"
     },
     {
         "id": 39,
@@ -688,7 +688,7 @@ const productos = [
             "cabina": true
         },
         "imagen": "img/maquinaria/michigan/t25-40c-42.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/676_T2540CAmichigana.pdf"
     },
     {
         "id": 43,
@@ -705,7 +705,7 @@ const productos = [
             "motorizacion": "Eléctrica"
         },
         "imagen": "img/maquinaria/michigan/e15-30-43.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/400_MichiganELEVADORElectricE1530.pdf"
     },
     {
         "id": 44,
@@ -722,7 +722,7 @@ const productos = [
             "motorizacion": "Eléctrica"
         },
         "imagen": "img/maquinaria/michigan/e15-45-44.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/403_MichiganELEVADORElectricE1545.pdf"
     },
     {
         "id": 45,
@@ -738,7 +738,7 @@ const productos = [
             "motorizacion": "Eléctrica"
         },
         "imagen": "img/maquinaria/michigan/e18-45-45.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/401_MichiganELEVADORElectricE1845.pdf"
     },
     {
         "id": 46,
@@ -754,7 +754,7 @@ const productos = [
             "motorizacion": "Eléctrica"
         },
         "imagen": "img/maquinaria/michigan/e25-45-46.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/426_389MichiganELEVADORElectricE2545.pdf"
     },
     {
         "id": 47,
@@ -786,7 +786,7 @@ const productos = [
             "motorizacion": "Eléctrica"
         },
         "imagen": "img/maquinaria/michigan/e30-45-48.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/427_390MichiganELEVADORElectricE3045.pdf"
     },
     {
         "id": 49,
@@ -834,7 +834,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/101-25ii-51.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/589_566BASEMichiganRetropalas4WD10125II.pdf"
     },
     {
         "id": 52,
@@ -850,7 +850,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/100-lk-52.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/646_BASEMichiganRetropalas4WD100LK.pdf"
     },
     {
         "id": 53,
@@ -881,7 +881,7 @@ const productos = [
             "aireAcondicionado": false
         },
         "imagen": "img/maquinaria/michigan/mp45iii-54.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/626_BASEMichiganMiniCargadoraMP45III.pdf"
     },
     {
         "id": 55,
@@ -897,7 +897,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/mp36-55.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/627_BASEMichiganMiniCargadoraMP36.pdf"
     },
     {
         "id": 56,
@@ -913,7 +913,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/mp42-56.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/591_BASEMichiganMiniCargadoraMP42.pdf"
     },
     {
         "id": 57,
@@ -929,7 +929,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/mp55-57.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/544_BASEMichiganMiniCargadoraMP55.pdf"
     },
     {
         "id": 58,
@@ -945,7 +945,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/mp63-58.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/543_BASEMichiganMiniCargadoraMP63.pdf"
     },
     {
         "id": 59,
@@ -993,7 +993,7 @@ const productos = [
             "rodado": "Orugas"
         },
         "imagen": "img/maquinaria/michigan/me80-61.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/553_BASEMichiganExcavadoraME80.pdf"
     },
     {
         "id": 62,
@@ -1009,7 +1009,7 @@ const productos = [
             "rodado": "Orugas"
         },
         "imagen": "img/maquinaria/michigan/me150-62.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/554_BASEMichiganExcavadoraME150.pdf"
     },
     {
         "id": 63,
@@ -1041,7 +1041,7 @@ const productos = [
             "rodado": "Orugas"
         },
         "imagen": "img/maquinaria/michigan/me220-1-64.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/613_611BASEMichiganExcavadoraME220.1.pdf"
     },
     {
         "id": 65,
@@ -1058,7 +1058,7 @@ const productos = [
             "emisiones": "Tier III"
         },
         "imagen": "img/maquinaria/michigan/me350-65.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/558_BASEMichiganExcavadoraME350.pdf"
     },
     {
         "id": 66,
@@ -1075,7 +1075,7 @@ const productos = [
             "traccion": "4x4"
         },
         "imagen": "img/maquinaria/michigan/men7-66.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/600_BASEMichiganExcavadoraMEN7.pdf"
     },
     {
         "id": 67,
@@ -1092,7 +1092,7 @@ const productos = [
             "traccion": "4x4"
         },
         "imagen": "img/maquinaria/michigan/men10-67.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/546_BASEMichiganExcavadoraMEN10.pdf"
     },
     {
         "id": 68,
@@ -1109,7 +1109,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/hd170m-68.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/597_265MotoniveladoraHD170MAILs.pdf"
     },
     {
         "id": 69,
@@ -1126,7 +1126,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/hd180m-69.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/612_MichiganMotoniveladoraHD180M.pdf"
     },
     {
         "id": 70,
@@ -1143,7 +1143,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/hd220m-70.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/269_MotoniveladoraHD220MMAILs.pdf"
     },
     {
         "id": 71,
@@ -1212,7 +1212,7 @@ const productos = [
             "cantidadRipper": 3
         },
         "imagen": "img/maquinaria/michigan/md18-74.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/605_527MD18.pdf"
     },
     {
         "id": 75,
@@ -1229,7 +1229,7 @@ const productos = [
             "cantidadRipper": 1
         },
         "imagen": "img/maquinaria/michigan/md23-75.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/559_MD23.pdf"
     },
     {
         "id": 76,
@@ -1245,7 +1245,7 @@ const productos = [
             "alturaElevacion": "7 m"
         },
         "imagen": "img/maquinaria/michigan/th3-7-76.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/674_10582200N.pdf"
     },
     {
         "id": 77,
@@ -1290,7 +1290,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/pt50-79.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/474_465421PortatroncosPT50.pdf"
     },
     {
         "id": 80,
@@ -1306,7 +1306,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/pt55-80.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/465_421PortatroncosPT552003.pdf"
     },
     {
         "id": 81,
@@ -1338,7 +1338,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/michigan/pt95-82.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/664_BASEMichiganMiniCargadoraPT95.pdf"
     },
     {
         "id": 83,
@@ -1355,7 +1355,7 @@ const productos = [
             "motorizacion": "Eléctrica"
         },
         "imagen": "img/maquinaria/michigan/15-30-83.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/409_MichiganAPILADORElectric1530.pdf"
     },
     {
         "id": 84,
@@ -1372,7 +1372,7 @@ const productos = [
             "motorizacion": "Eléctrica"
         },
         "imagen": "img/maquinaria/michigan/15-45-84.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/410_MichiganAPILADORElectric1545.pdf"
     },
     {
         "id": 85,
@@ -1501,7 +1501,7 @@ const productos = [
             "motorizacion": "Eléctrica"
         },
         "imagen": "img/maquinaria/michigan/eet8-92.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/677_631ElevadorTijeraEET8Michigan13.pdf"
     },
     {
         "id": 93,
@@ -1517,7 +1517,7 @@ const productos = [
             "motorizacion": "Eléctrica"
         },
         "imagen": "img/maquinaria/michigan/eet14-93.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.michiganweb.com.ar/assets/ficha_tecnica/678_630ElevadorTijeraEET14Michigan22.pdf"
     },
     {
         "id": 94,
@@ -2029,7 +2029,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/hanomag/stark-1400-4ca-127.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10506041N.pdf"
     },
     {
         "id": 128,
@@ -2044,7 +2044,7 @@ const productos = [
             "cabina": true
         },
         "imagen": "img/maquinaria/hanomag/stark-1800-4ca-128.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10506990N.pdf"
     },
     {
         "id": 129,
@@ -2109,7 +2109,7 @@ const productos = [
             "ultraLenta": true
         },
         "imagen": "img/maquinaria/hanomag/tf704-132.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10508248N.pdf"
     },
     {
         "id": 133,
@@ -2124,7 +2124,7 @@ const productos = [
             "tipo": "Agrícola"
         },
         "imagen": "img/maquinaria/hanomag/tr45-133.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10516504N.pdf"
     },
     {
         "id": 134,
@@ -2140,7 +2140,7 @@ const productos = [
             "proteccion": "ROPS"
         },
         "imagen": "img/maquinaria/hanomag/tr80-134.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10516520N.pdf"
     },
     {
         "id": 135,
@@ -2156,7 +2156,7 @@ const productos = [
             "proteccion": "ROPS"
         },
         "imagen": "img/maquinaria/hanomag/tr85-135.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10516524N.pdf"
     },
     {
         "id": 136,
@@ -2172,7 +2172,7 @@ const productos = [
             "proteccion": "ROPS"
         },
         "imagen": "img/maquinaria/hanomag/tr115-136.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10516530N.pdf"
     },
     {
         "id": 137,
@@ -2189,7 +2189,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/hanomag/tr115ca-137.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10516532.1N.pdf"
     },
     {
         "id": 138,
@@ -2206,7 +2206,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/hanomag/tr145ca-138.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10516548.1N.pdf"
     },
     {
         "id": 139,
@@ -2241,7 +2241,7 @@ const productos = [
             "aireAcondicionado": true
         },
         "imagen": "img/maquinaria/hanomag/tr175ca-140.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10516558N.pdf"
     },
     {
         "id": 141,
@@ -2358,7 +2358,7 @@ const productos = [
             "aireAcondicionado": false
         },
         "imagen": "img/maquinaria/hanomag/e143-147.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10530050N.pdf"
     },
     {
         "id": 148,
@@ -2376,7 +2376,7 @@ const productos = [
             "proteccion": "ROPS"
         },
         "imagen": "img/maquinaria/hanomag/e100-4-ii-148.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10582116N.pdf"
     },
     {
         "id": 149,
@@ -2394,7 +2394,7 @@ const productos = [
             "cabina": true
         },
         "imagen": "img/maquinaria/hanomag/e100-4c-ii-149.jpg",
-        "fichaTecnica": ""
+        "fichaTecnica": "https://www.hanomag.com.ar/ficha_tecnica/10582116IIN.pdf"
     },
     {
         "id": 150,

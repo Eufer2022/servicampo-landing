@@ -6,6 +6,13 @@
 
 "use strict";
 
+// Configuracion de WhatsApp
+
+const WHATSAPP_NUMERO = "5492494000212";
+
+function generarEnlaceWhatsApp(mensaje) {
+    return `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(mensaje)}`;
+}
 console.log("JavaScript conectado correctamente");
 
 /* ========================================
@@ -374,10 +381,22 @@ function mostrarDetalles(id) {
     });
 
     if (!producto) {
-
-        return;
+           return;
 
     }
+
+        const mensajeWhatsApp = [
+    "Hola, me comunico desde la página web de Servicampo Tandil.",
+    "",
+    "Estoy interesado en la siguiente maquinaria:",
+    `Marca: ${producto.marca}`,
+    `Modelo: ${producto.modelo}`,
+    "",
+    "Quisiera recibir más información. Muchas gracias."
+].join("\n");
+
+const enlaceWhatsApp = generarEnlaceWhatsApp(mensajeWhatsApp);
+
 
     let filasCaracteristicas = "";
 
@@ -433,6 +452,12 @@ function mostrarDetalles(id) {
         </table>
 
         <div class="modal-acciones">
+            <a href="${enlaceWhatsApp}"
+        class="btn btn-whatsapp"
+        target="_blank"
+        rel="noopener noreferrer">
+        Consultar por WhatsApp
+        </a>
 
             ${producto.fichaTecnica ? `
 
@@ -492,3 +517,47 @@ cerrarModal.addEventListener("click", function () {
 
 });
 
+// Activar boton flotante de WhatsApp
+
+const whatsappFlotante = document.getElementById("whatsapp-flotante");
+
+whatsappFlotante.href = generarEnlaceWhatsApp(
+    "Hola, me comunico desde la página web de Servicampo Tandil. Quisiera realizar una consulta."
+);
+// Formulario de contacto
+
+const formContacto = document.getElementById("form-contacto");
+
+const botonEnviar = formContacto.querySelector(
+    'button[type="submit"]'
+);
+
+botonEnviar.disabled = false;
+
+formContacto.addEventListener("submit", function(evento) {
+
+    evento.preventDefault();
+
+    if (!formContacto.reportValidity()) {
+        return;
+    }
+
+    const datos = new FormData(formContacto);
+
+    let mensaje = "Hola, me comunico desde la página web de Servicampo Tandil.\n\n";
+
+    for (const [campo, valor] of datos.entries()) {
+
+        if (String(valor).trim() !== "") {
+            const etiqueta = campo.charAt(0).toUpperCase()
+                + campo.slice(1);
+
+            mensaje += `${etiqueta}: ${valor}\n`;
+        }
+    }
+
+    const enlace = generarEnlaceWhatsApp(mensaje);
+
+    window.open(enlace, "_blank", "noopener,noreferrer");
+
+});
