@@ -94,7 +94,9 @@ const productosPorPagina = 12;
 
 let paginaActual = 1;
 
-let productosVisibles = productos;
+const productosPublicados = productos.filter(p => p.imagen);
+
+let productosVisibles = productosPublicados;
 
 const paginacion = document.getElementById("paginacion");
 
@@ -222,8 +224,9 @@ function filtrarProductos() {
 
     const categoriaSeleccionada = filtroCategoria.value;
 
-    const productosFiltrados = productos.filter(
-        function (producto) {
+    
+    const productosFiltrados = productosPublicados.filter
+        (function(producto) {
 
             const coincideBusqueda = producto.modelo
                 .toLowerCase()
